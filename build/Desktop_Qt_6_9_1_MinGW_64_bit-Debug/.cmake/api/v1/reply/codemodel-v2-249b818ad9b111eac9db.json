@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-30101204bc40096b3735.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "this-is-it",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "this-is-it::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-this-is-it-Debug-18ba678302d7e9978e7e.json",
+					"name" : "this-is-it",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "this-is-it_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-this-is-it_autogen-Debug-cbe8dce0f0aa0f3038f4.json",
+					"name" : "this-is-it_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "this-is-it_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-this-is-it_autogen_timestamp_deps-Debug-0345dda75a3de948ff3d.json",
+					"name" : "this-is-it_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/C++/Qt/projects/this-is-it/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug",
+		"source" : "C:/C++/Qt/projects/this-is-it"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

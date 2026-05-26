@@ -1,0 +1,359 @@
+[
+    {
+        "booked_by": "none",
+        "booking_status": "available",
+        "price": 85,
+        "room_number": 100,
+        "room_type": "Double"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 55,
+        "room_number": 101,
+        "room_type": "Single"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 160,
+        "room_number": 102,
+        "room_type": "Suite"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 200,
+        "room_number": 103,
+        "room_type": "Deluxe"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 60,
+        "room_number": 104,
+        "room_type": "Single"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 90,
+        "room_number": 105,
+        "room_type": "Double"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 170,
+        "room_number": 106,
+        "room_type": "Suite"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 52,
+        "room_number": 107,
+        "room_type": "Single"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 210,
+        "room_number": 108,
+        "room_type": "Deluxe"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 155,
+        "room_number": 109,
+        "room_type": "Suite"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 82,
+        "room_number": 110,
+        "room_type": "Double"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 58,
+        "room_number": 111,
+        "room_type": "Single"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 165,
+        "room_number": 112,
+        "room_type": "Suite"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 195,
+        "room_number": 113,
+        "room_type": "Deluxe"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 88,
+        "room_number": 114,
+        "room_type": "Double"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 61,
+        "room_number": 115,
+        "room_type": "Single"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 175,
+        "room_number": 116,
+        "room_type": "Suite"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 205,
+        "room_number": 117,
+        "room_type": "Deluxe"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 86,
+        "room_number": 118,
+        "room_type": "Double"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 59,
+        "room_number": 119,
+        "room_type": "Single"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 168,
+        "room_number": 120,
+        "room_type": "Suite"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 198,
+        "room_number": 121,
+        "room_type": "Deluxe"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 84,
+        "room_number": 122,
+        "room_type": "Double"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 56,
+        "room_number": 123,
+        "room_type": "Single"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 162,
+        "room_number": 124,
+        "room_type": "Suite"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 202,
+        "room_number": 125,
+        "room_type": "Deluxe"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 87,
+        "room_number": 126,
+        "room_type": "Double"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 53,
+        "room_number": 127,
+        "room_type": "Single"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 158,
+        "room_number": 128,
+        "room_type": "Suite"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 207,
+        "room_number": 129,
+        "room_type": "Deluxe"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 91,
+        "room_number": 130,
+        "room_type": "Double"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 57,
+        "room_number": 131,
+        "room_type": "Single"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 172,
+        "room_number": 132,
+        "room_type": "Suite"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 212,
+        "room_number": 133,
+        "room_type": "Deluxe"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 89,
+        "room_number": 134,
+        "room_type": "Double"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 60,
+        "room_number": 135,
+        "room_type": "Single"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 178,
+        "room_number": 136,
+        "room_type": "Suite"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 208,
+        "room_number": 137,
+        "room_type": "Deluxe"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 85,
+        "room_number": 138,
+        "room_type": "Double"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 55,
+        "room_number": 139,
+        "room_type": "Single"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 165,
+        "room_number": 140,
+        "room_type": "Suite"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 203,
+        "room_number": 141,
+        "room_type": "Deluxe"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 88,
+        "room_number": 142,
+        "room_type": "Double"
+    },
+    {
+        "booked_by": "none",
+        "booking_status": "available",
+        "price": 57,
+        "room_number": 143,
+        "room_type": "Single"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 170,
+        "room_number": 144,
+        "room_type": "Suite"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 210,
+        "room_number": 145,
+        "room_type": "Deluxe"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 90,
+        "room_number": 146,
+        "room_type": "Double"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 59,
+        "room_number": 147,
+        "room_type": "Single"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 175,
+        "room_number": 148,
+        "room_type": "Suite"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 215,
+        "room_number": 149,
+        "room_type": "Deluxe"
+    },
+    {
+        "booked_by": "None",
+        "booking_status": "available",
+        "price": 92,
+        "room_number": 150,
+        "room_type": "Double"
+    }
+]
